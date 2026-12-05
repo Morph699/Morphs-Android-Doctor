@@ -1,4 +1,4 @@
-<img width="2048" height="2048" alt="AndroidDoctor" src="https://github.com/user-attachments/assets/eb07d651-93d5-4974-aec4-cadb477e4900" />
+<img width="896" height="449" alt="image" src="https://github.com/user-attachments/assets/6b07ef1f-f65c-42c9-911d-4d0c672aa0ab" />
 
 ### Morphs Android Doctor (v4.7) — Product Overview
 
